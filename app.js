@@ -255,6 +255,7 @@ setInterval(updateJakartaTime, 1000);
    Projects Rendering, Filtering, Search & 3D Spotlight
    ========================================================================== */
 const companyLogos = {
+  'IPB UNIVERSITY': { file: 'ipb.png', name: 'IPB University', style: 'ipb' },
   'ADIRA FINANCE': { file: 'adira.png', name: 'Adira Finance', style: 'adira' },
   'MOLADIN': { file: 'moladin.svg', name: 'Moladin', style: 'moladin' },
   'GUE ECOSYSTEM': { file: 'gue.png', name: 'GUE Ecosystem', style: 'gue' }

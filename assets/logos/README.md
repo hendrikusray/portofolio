@@ -8,3 +8,5 @@ Local copies used to identify organizations in the portfolio. Original image ass
 - `atma-jaya.png`: https://logo.uajy.ac.id/wp-content/uploads/2021/07/cropped-logo-270x270.png
 
 These web-sourced variants are not the original chat attachment files.
+
+- `ipb.png`: https://www.ipb.ac.id/media/images/logo-ipb.jpg, linked from https://www.ipb.ac.id/page/lambang-dan-bendera/.

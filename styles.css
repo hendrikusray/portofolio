@@ -1306,3 +1306,6 @@ dialog::backdrop{
   .project-company { gap:8px; font-size:8px; }
   .project-meta>span:last-child { font-size:8px; }
 }
+
+.company-logo--ipb,.project-company .company-logo--ipb { width:44px; height:44px; }
+.company-logo--ipb img { filter:grayscale(1); opacity:.72; border-radius:50%; }
