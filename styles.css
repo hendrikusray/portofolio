@@ -1170,3 +1170,30 @@ dialog::backdrop{
   background:#c3ee91;
   color:#1b2418;
 }
+
+/* Inline SVG App & Tech Logos */
+.contact-action-icon svg{
+  display:block;
+}
+.skill-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.skill-icon{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:14px;
+  height:14px;
+  color:var(--green);
+  flex-shrink:0;
+}
+.skill-icon svg{
+  width:14px;
+  height:14px;
+  display:block;
+}
+.skill-pill.active .skill-icon{
+  color:#fbf9f4;
+}
