@@ -1,6 +1,6 @@
 # Company logo sources
 
-Local copies used to identify organizations in the portfolio. Logos retain their original colors and aspect ratios.
+Local copies used to identify organizations in the portfolio. Original image assets are preserved. CSS presents monochrome logos without colored tiles to match the warm portfolio theme; aspect ratios remain unchanged.
 
 - `adira.png`: Adira Finance wordmark, https://commons.wikimedia.org/wiki/File:AF-Logo-Sponsor.png (original: https://upload.wikimedia.org/wikipedia/commons/e/e8/AF-Logo-Sponsor.png).
 - `moladin.svg`: https://moladin.com/wp-content/uploads/2025/09/moladin-logo-white-1.svg
