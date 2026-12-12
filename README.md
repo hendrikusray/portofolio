@@ -13,6 +13,9 @@ Open http://localhost:3000. Requires Python 3. Alternatively, open `index.html` 
 ## Features
 
 - Six projects with category filters and detail dialogs that support Escape.
+- Live project search combined with category filters, an empty-state reset, and previous/next case study navigation.
+- Clickable architecture layers and a replayable, illustrative request walkthrough from interface to data.
+- Scroll progress, section reveals, and pointer highlights that respect reduced-motion preferences.
 - Experience accordions, active-section navigation, CV download, email, and LinkedIn.
 - Responsive layout, keyboard navigation, reduced motion, and accessible status messages.
 
