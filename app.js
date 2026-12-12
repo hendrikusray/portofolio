@@ -884,7 +884,7 @@ const commands = [
   { title: 'Copy Email Address', group: 'Contact', icon: '⧉', keywords: 'mail gmail hendrikusray', run: () => copyEmailAddress() },
   { title: 'Download CV (PDF)', group: 'Contact', icon: '↓', keywords: 'resume curriculum vitae', run: () => { const a = document.createElement('a'); a.href = 'assets/CV_Hendrikus_Adi_Purnama.pdf'; a.download = ''; a.click(); showToast('Downloading CV…'); } },
   { title: 'Open LinkedIn Profile', group: 'Contact', icon: 'in', keywords: 'social profile network', run: () => window.open('https://www.linkedin.com/in/hendrikusadi', '_blank', 'noopener,noreferrer') },
-  { title: 'Chat on WhatsApp', group: 'Contact', icon: '✆', keywords: 'whatsapp wa phone chat 085954581261', run: () => window.open('https://wa.me/6285954581261', '_blank', 'noopener,noreferrer') },
+  { title: 'Chat on WhatsApp', group: 'Contact', icon: '✆', keywords: 'whatsapp wa phone chat +6285954581261', run: () => window.open('https://wa.me/6285954581261', '_blank', 'noopener,noreferrer') },
   { title: 'Jump to About', group: 'Section', icon: '#', keywords: 'bio stats experience years', run: () => scrollToSection('#about') },
   { title: 'Jump to Selected Work', group: 'Section', icon: '#', keywords: 'projects portfolio case studies', run: () => scrollToSection('#work') },
   { title: 'Jump to Experience', group: 'Section', icon: '#', keywords: 'career timeline jobs adira moladin', run: () => scrollToSection('#experience') },
