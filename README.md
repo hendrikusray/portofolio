@@ -1,23 +1,23 @@
 # Hendrikus Adi Purnama — Portfolio
 
-Website portofolio responsif berbahasa Indonesia, berdasarkan CV yang diberikan. Dibangun dengan HTML, CSS, dan JavaScript tanpa build step atau dependency runtime.
+A responsive English-language portfolio based on the supplied CV. Built with HTML, CSS, and JavaScript, with no build step or runtime dependencies.
 
-## Jalankan
+## Run locally
 
 ```sh
 npm run dev
 ```
 
-Buka http://localhost:3000. Memerlukan Python 3. Alternatif: buka `index.html` langsung; salin email memerlukan secure context dan izin clipboard browser.
+Open http://localhost:3000. Requires Python 3. Alternatively, open `index.html` directly; copying the email address requires a secure context and browser clipboard permission.
 
-## Fitur
+## Features
 
-- Filter enam proyek berdasarkan kategori dan dialog detail yang mendukung Escape.
-- Accordion pengalaman kerja, navigasi bagian aktif, unduhan CV, email, dan LinkedIn.
-- Layout mobile, navigasi keyboard, reduced motion, dan status aksesibel.
+- Six projects with category filters and detail dialogs that support Escape.
+- Experience accordions, active-section navigation, CV download, email, and LinkedIn.
+- Responsive layout, keyboard navigation, reduced motion, and accessible status messages.
 
-Konten proyek ada di `app.js`, konten profil di `index.html`, dan desain di `styles.css`. Visual proyek adalah ilustrasi konseptual. Font Google bersifat opsional dengan fallback sans-serif. CV unduhan memuat informasi kontak dari dokumen asli; tinjau sebelum publikasi.
+Project content lives in `app.js`, profile content in `index.html`, and styles in `styles.css`. Project visuals are conceptual illustrations. Google Fonts are optional, with a sans-serif fallback. The downloadable CV contains contact information from the original document; review it before publishing.
 
-## Validasi
+## Validation
 
-`npm run check` memeriksa sintaks JavaScript. Untuk deployment statis, unggah `index.html`, `styles.css`, `app.js`, dan folder `assets`.
+`npm run check` checks JavaScript syntax. For static deployment, upload `index.html`, `styles.css`, `app.js`, and the `assets` directory.
