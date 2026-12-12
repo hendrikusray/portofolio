@@ -254,6 +254,16 @@ setInterval(updateJakartaTime, 1000);
 /* ==========================================================================
    Projects Rendering, Filtering, Search & 3D Spotlight
    ========================================================================== */
+const companyLogos = {
+  'ADIRA FINANCE': { file: 'adira.png', name: 'Adira Finance', style: 'adira' },
+  'MOLADIN': { file: 'moladin.svg', name: 'Moladin', style: 'moladin' },
+  'GUE ECOSYSTEM': { file: 'gue.png', name: 'GUE Ecosystem', style: 'gue' }
+};
+function companyLogo(company) {
+  const logo = companyLogos[company];
+  return logo ? `<span class="company-logo company-logo--${logo.style}"><img src="assets/logos/${logo.file}" alt="${logo.name} logo" width="140" height="64" loading="lazy"></span>` : '';
+}
+
 function artwork(type) {
   if (type === 'lending') {
     return '<div class="mini-window"><div class="mini-title">danadira<span>● Digital lending</span></div><div class="mini-line">LOAN LIFECYCLE<b>End-to-end</b></div><div class="mini-chart">' + [25, 45, 37, 65, 53, 80, 72, 100].map(n => `<i style="height:${n}%"></i>`).join('') + '</div><div class="mini-line"><span>Origination</span><span>Contract</span><span>Servicing</span></div></div>';
@@ -295,7 +305,7 @@ function renderProjects() {
           <span class="preview-number">0${i + 1} / 06</span>
           ${artwork(p.type)}
         </div>
-        <div class="project-meta"><span>${p.company}</span><span>CASE STUDY</span></div>
+        <div class="project-meta"><span class="project-company">${companyLogo(p.company)}<span>${p.company}</span></span><span>CASE STUDY</span></div>
         <h3>${p.title}</h3>
         <p>${p.desc}</p>
         <span class="case-study-action">View case study</span>
@@ -363,6 +373,7 @@ function showProject(index) {
   currentProject = index;
   const p = projects[index];
   document.querySelector('#dialog-content').innerHTML = `
+    ${companyLogo(p.company)}
     <span class="job-date">${p.label} · ${p.company}</span>
     <h2 id="dialog-title">${p.title}</h2>
     <div class="tags">${p.tags.map(t => `<button type="button" class="tag-btn" data-dialog-tag="${t}">${t}</button>`).join('')}</div>
