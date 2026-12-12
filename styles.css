@@ -1197,3 +1197,63 @@ dialog::backdrop{
 .skill-pill.active .skill-icon{
   color:#fbf9f4;
 }
+
+/* Company & University Logo Badges */
+.org-row{
+  display:flex;
+  align-items:flex-start;
+  gap:15px;
+}
+.org-logo{
+  display:inline-flex;
+  flex-shrink:0;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 12px rgba(27,32,24,.1);
+  border:1px solid rgba(27,32,24,.08);
+  margin-top:2px;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.org-logo svg{
+  display:block;
+}
+.timeline summary:hover .org-logo,
+.edu-card:hover .org-logo{
+  transform:translateY(-2px);
+  box-shadow:0 8px 18px rgba(27,32,24,.14);
+}
+.org-info{
+  flex:1;
+  min-width:0;
+}
+.job-toggle{
+  font-size:20px;
+  font-weight:400;
+  color:var(--green);
+  line-height:1;
+  padding-top:16px;
+  margin-left:auto;
+}
+.timeline details>p,
+.timeline details>.tags{
+  padding-left:55px;
+}
+.edu-card{
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+}
+.edu-info{
+  flex:1;
+  min-width:0;
+}
+@media(max-width:650px){
+  .timeline details>p,
+  .timeline details>.tags{
+    padding-left:0;
+  }
+  .org-row,
+  .edu-card{
+    gap:12px;
+  }
+}
