@@ -641,3 +641,20 @@ header.scrolled{
   .project-preview{transform:none!important}
   .flow-packet{display:none}
 }
+
+/* WhatsApp contact option & 3-column contact grid */
+.contact-options{
+  grid-template-columns:repeat(3,1fr);
+}
+.whatsapp-action{
+  background:#d8f4b9;
+  color:#213219;
+}
+.whatsapp-action:hover{
+  background:#e9fbd7;
+}
+@media(max-width:900px){
+  .contact-options{
+    grid-template-columns:1fr;
+  }
+}
